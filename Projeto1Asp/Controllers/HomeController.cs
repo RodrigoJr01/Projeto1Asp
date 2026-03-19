@@ -15,6 +15,13 @@ namespace Projeto1Asp.Controllers
 
         public IActionResult Index()
         {
+            //ViewBag = Armazena dados
+            ViewBag.NomeUsuario = "Niko Sakai";
+            ViewBag.EmailUsuario = "zinxrodrigo01@gmail.com";
+            ViewBag.DataAcesso = DateTime.Now.ToLongDateString();
+            ViewBag.NívelAcesso = "Usuario";
+
+
             return View();
         }
 
